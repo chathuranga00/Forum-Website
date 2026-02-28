@@ -1,0 +1,24 @@
+/* card zoom effect on hover */
+.sport-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.sport-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Hide the overlay title initially */
+.sport-title-overlay {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none; /* allow click to pass through */
+}
+
+/* Show the title on hover */
+.sport-card:hover .sport-title-overlay {
+  opacity: 1;
+}
+
+body {
+  font-family: 'Roboto Condensed', sans-serif;
+}
